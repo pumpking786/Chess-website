@@ -321,7 +321,7 @@ export default function H1ChessProfilePage() {
         {/* Email */}
         <div className="relative group inline-block">
           <a
-            href="mailto:pramitamatya786@gmail.com"
+            href="mailto:mail@pramitamatya.com.np"
             target="_blank"
             rel="noopener noreferrer"
           >
